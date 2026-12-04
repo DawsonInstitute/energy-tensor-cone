@@ -33,7 +33,6 @@ energy-tensor-cone/
 │   ├── TODO.md                        # Active tasks
 │   ├── TODO-completed.md              # Completed task log
 │   ├── TODO-BLOCKED.md                # Blocked items awaiting external input
-│   ├── TERMINAL_FIX.md                # Development environment notes (VSCode Lean extension)
 │   ├── history/
 │   │   └── history.md                 # Session-by-session change log
 │   ├── verification.md                # Mathematical definition cross-checks vs. literature

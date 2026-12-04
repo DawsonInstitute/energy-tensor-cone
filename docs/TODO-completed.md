@@ -8,7 +8,7 @@ This document tracks tasks that have been completed for the energy-tensor-cone p
 
 - **F1**: Updated `README.md` badge and status block: DOI 18522457 → 18522456; added "Submitted to Physical Review D: February 21, 2026" and separate dataset DOI 18727839; removed old "target" wording.
 - **F2**: Updated `.github/profile/README.md`: energy-tensor-cone section DOI → 18522456, target CMP → "Submitted: Physical Review D (February 2026)"; added dataset DOI; updated Recent Highlights theorem count (10 → 35) and added PRD submission bullet.
-- **F3**: Removed `~/Code/asciimath/DawsonInstitute-dot-github` duplicate clone; removed its folder entry from `energy/energy.code-workspace`.
+- **F3**: Removed `<workspace>/DawsonInstitute-dot-github` duplicate clone; removed its folder entry from `energy/energy.code-workspace`.
 - **F4**: Updated `www/index.html`: energy-tensor-cone entry DOI → 18522456, description updated to 35 theorems, added PRD submission status and dataset DOI link.
 - **F5**: Updated `aqei-bridge/README.md`: "still-in-review CQG manuscript" → "submitted to PRD companion manuscript"; updated file path from `aqei-cone-formalization-cqg.tex` → `aqei-cone-formalization-prd.tex`.
 - **F6**: Updated `energy/README.md`: added `energy-tensor-cone` entry under DawsonInstitute repos with PRD submission status, DOI, and dataset DOI.
@@ -268,7 +268,7 @@ To be created:
 **Status:** All repository structure files exist and are functional.
 
 **What was done:**
-- Created full directory structure under `~/Code/asciimath/energy-tensor-cone/`
+- Created full directory structure under `<workspace>/energy-tensor-cone/`
 - All required directories present: `mathematica/`, `lean/src/`, `python/`, `tests/`
 - Test scripts created and executable: `build_lean.sh`, `python_tests.sh`, `mathematica_tests.sh`, `lean_tests.sh`
 - Top-level `run_tests.sh` orchestrates all tests successfully
@@ -350,7 +350,7 @@ To be created:
 - Fixed terminal crash issues by disabling Lean extension auto-start
 - Optimized file watchers for build artifacts
 - Relocated repository to correct workspace structure
-- Comprehensive documentation in `docs/TERMINAL_FIX.md` and `docs/history/history.md`
+- Comprehensive documentation in `docs/history/history.md`
 
 **Proof Progress:**
 - Proved affine admissible sets are closed and convex (arbitrary index families)

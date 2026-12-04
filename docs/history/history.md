@@ -30,7 +30,7 @@ Completed: *Run tests, commit, push* (6/6)
 
 **Done**
 - Created public repo: https://github.com/arcticoder/energy-tensor-cone
-- Cloned to `~/Code/asciimath/energy/energy-tensor-cone`
+- Cloned to `<workspace>/energy/energy-tensor-cone`
 - Added it to the multi-root workspace: energy/energy.code-workspace
 
 **Repo Layout + Contents**
@@ -121,7 +121,7 @@ The **Lean 4 VSCode extension** was automatically starting a Lean Language Serve
 ✅ Changes committed and pushed to both repos
 
 ## About the Directory Structure
-The `~/Code/asciimath/energy/energy-tensor-cone` folder is correctly placed:
+The `<workspace>/energy/energy-tensor-cone` folder is correctly placed:
 - It's a **separate git repository** (has its own .git)
 - It's included in the workspace via energy.code-workspace
 - The parent `energy` repo shows it as `??` (untracked) which is **normal** for nested git repos
@@ -156,7 +156,7 @@ If you want the next bridge after this, the natural move is to **connect `AQEI.s
 ---
 The `energy-tensor-cone` repo has been successfully relocated and the workspace updated:
 
-✅ **Moved**: `~/Code/asciimath/energy/energy-tensor-cone` → `~/Code/asciimath/energy-tensor-cone`  
+✅ **Moved**: `<workspace>/energy/energy-tensor-cone` → `<workspace>/energy-tensor-cone`  
 ✅ **Updated**: energy.code-workspace path from `"./energy-tensor-cone"` to `"../energy-tensor-cone"`  
 ✅ **Committed & pushed**: workspace file changes to the energy repo  
 ✅ **Verified**: All tests pass from the new location
@@ -1573,7 +1573,7 @@ Three real lies fixed, committed `08b5701`, pushed:
 ---
 Starting: *Run tests and commit* (6/6)
 
-Ran terminal command:  cd /home/echo_/Code/asciimath/energy-tensor-cone && git diff --stat && git add README.md docs/test_validation.md && git commit -m "fix: README layout + test_validation.md accuracy
+Ran terminal command:  cd <workspace>/energy-tensor-cone && git diff --stat && git add README.md docs/test_validation.md && git commit -m "fix: README layout + test_validation.md accuracy
 
 README.md:
 - Add missing python/pyproject.toml, python/sanity_checks.py,
