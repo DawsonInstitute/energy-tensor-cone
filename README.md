@@ -38,7 +38,7 @@ energy-tensor-cone/
 │   │   └── history.md                 # Session-by-session change log
 │   ├── verification.md                # Mathematical definition cross-checks vs. literature
 │   ├── test_validation.md             # Test suite validation report
-│   └── theorem_verification.md        # Lean theorem inventory (35 proven + 2 intentional sorry)
+│   └── theorem_verification.md        # Lean theorem inventory (the sources currently declare 38 theorems and lemmas, with 4 `sorry` uses; see the file for detail)
 ├── lean/                              # Formal core
 │   ├── lakefile.lean                  # Lake build config (Lean 4 project)
 │   ├── lake-manifest.json             # Pinned dependency versions
